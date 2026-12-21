@@ -1,0 +1,23 @@
+Cerita Malam 3D PRO Package
+Copyright (c) 2026 XANDER
+
+All rights reserved.
+
+Buyer license:
+- The buyer may use this package for their own video production, including
+  videos that are monetized.
+- The buyer may modify the templates for their own productions.
+- The buyer may not resell, redistribute, share, or upload this package,
+  in whole or in part, whether for free or for payment, without written
+  permission from the owner.
+- The buyer may not claim the package, its instructions, or its templates
+  as their own product.
+
+This package contains original instructions, references, and templates. It
+does not include third-party render runtimes, fonts, audio, film scripts,
+or film files. Third-party tools used with this package remain under their
+own licenses.
+
+No warranty is provided. Results depend on the buyer's script, voice
+recordings, direction, and computer performance. Rendering a long 3D
+animated film can take hours.
