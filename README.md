@@ -93,7 +93,7 @@ Once the skill is installed, just ask like this:
 
 > Make a poster and thumbnail from the finished film, using the same characters.
 
-More ready-to-use prompts are in [project-template/ready-to-use-prompts.md](project-template/ready-to-use-prompts.md).
+The Pro package adds ready-to-use prompts, a buyer guide, and project templates.
 
 ## Folder structure
 
@@ -110,15 +110,6 @@ cerita-malam-3d/
 │   ├── original-characters.jpg
 │   ├── gallery-carriage.jpg
 │   └── gallery-train.jpg
-├── docs/
-│   ├── buyer-guide.md              <- step-by-step buyer guide
-│   ├── product-description.md      <- product page copy
-│   └── pricing-and-strategy.md     <- price tiers & selling strategy
-└── project-template/
-    ├── example-script.md
-    ├── example-timeline.json
-    ├── ready-to-use-prompts.md
-    └── render-checklist.md
 ```
 
 ## Pricing
