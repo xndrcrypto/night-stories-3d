@@ -1,4 +1,4 @@
-# Cerita Malam Character Reference
+# Night Stories Character Reference
 
 Style locked on 2026-12-21 by decision of XANDER, after trying and rejecting wooden puppet, papercraft, and anime 3D styles. The style in use is the original simple, stylized 3D characters.
 
