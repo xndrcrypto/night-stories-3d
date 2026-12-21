@@ -1,8 +1,8 @@
-# Cerita Malam 3D Horror Animation
+# Night Stories 3D Horror Animation
 
 ## Lock the character style
 
-- Use the original stylized low-poly true 3D character style for every Cerita Malam video unless the user explicitly asks for a different style.
+- Use the original stylized low-poly true 3D character style for every Night Stories video unless the user explicitly asks for a different style.
 
 - Keep XANDER as a taller, broader-shouldered short-haired male with a blue top and dark pants. Never give XANDER long hair.
 
