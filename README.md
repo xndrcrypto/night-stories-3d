@@ -1,8 +1,8 @@
-# Cerita Malam 3D
+# Night Stories 3D
 
-A production skill for 3D horror animated films on the **Cerita Malam** channel by **XANDER** — locked characters, clean text with no black boxes, and a render workflow you can stop and resume at any time.
+A production skill for 3D horror animated films on the **Night Stories** channel by **XANDER** — locked characters, clean text with no black boxes, and a render workflow you can stop and resume at any time.
 
-![Cerita Malam 3D cover](assets/cover.jpg)
+![Night Stories 3D cover](assets/cover.jpg)
 
 `Version 1.0` · `English` · `1920x1080 output` · `Buyer license`
 
@@ -10,7 +10,7 @@ A production skill for 3D horror animated films on the **Cerita Malam** channel 
 
 ## What is this?
 
-**Cerita Malam 3D** is a skill for the Muse AI agent that locks in the production style of the Cerita Malam horror animation channel. Once installed, every new video — including ones started in a brand-new chat — automatically uses the same characters, text rules, and production workflow. You bring the script and the voice recordings, and the rest follows the recipe in this skill.
+**Night Stories 3D** is a skill for the Muse AI agent that locks in the production style of the Night Stories horror animation channel. Once installed, every new video — including ones started in a brand-new chat — automatically uses the same characters, text rules, and production workflow. You bring the script and the voice recordings, and the rest follows the recipe in this skill.
 
 Films are built as real 3D scenes rendered from code: true 3D sets, fog, rain, warm lamps against a cold night palette, a moving camera, and characters who walk, run, turn their heads, and whose eyes turn black.
 
@@ -87,7 +87,7 @@ Send this package's zip file to Muse in chat and ask for it to be installed as a
 
 Once the skill is installed, just ask like this:
 
-> Make a new Cerita Malam video from this script and these voice recordings. Use the locked characters, text with no black background, and show me a preview before the full render.
+> Make a new Night Stories video from this script and these voice recordings. Use the locked characters, text with no black background, and show me a preview before the full render.
 
 > Continue yesterday's film render from the last chunk, do not redo what is already finished.
 
@@ -147,4 +147,4 @@ Results depend on the script, voice recordings, and the computer used for render
 
 ---
 
-Created by **XANDER** for the **Cerita Malam** channel. Happy creating — and be careful: never board the last train if your sister is already gone.
+Created by **XANDER** for the **Night Stories** channel. Happy creating — and be careful: never board the last train if your sister is already gone.
