@@ -116,9 +116,11 @@ cerita-malam-3d/
 
 | Package | Price | Contents |
 |---|---|---|
-| Basic | **USD 10** | Skill + character reference |
-| **Pro** | **USD 20** | Skill + buyer guide + project templates + ready-to-use prompts + render checklist |
-| Bundle | **USD 100** | Everything in Pro + all future updates + commercial license + priority support |
+| Basic | [**USD 10**](https://xanderceritamalam.gumroad.com/l/cerita-malam-3d-basic) | Skill + character reference |
+| **Pro** | [**USD 20**](https://xanderceritamalam.gumroad.com/l/cerita-malam-3d-pro) | Skill + buyer guide + project templates + ready-to-use prompts + render checklist |
+| Bundle | [**USD 100**](https://xanderceritamalam.gumroad.com/l/cerita-malam-3d-bundle) | Everything in Pro + all future updates + commercial license + priority support |
+
+Get the packages at the [XANDER store on Gumroad](https://xanderceritamalam.gumroad.com).
 
 ## License
 
