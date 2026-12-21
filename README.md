@@ -125,9 +125,9 @@ cerita-malam-3d/
 
 | Package | Price | Contents |
 |---|---|---|
-| Basic | IDR 99,000 (approx. USD 6) | Skill + character reference |
-| **Pro** | **IDR 200,000 (approx. USD 12)** | Skill + buyer guide + project templates + ready-to-use prompts + render checklist |
-| Bundle | IDR 299,000 (approx. USD 18) | Everything in Pro + future updates |
+| Basic | **USD 10** | Skill + character reference |
+| **Pro** | **USD 20** | Skill + buyer guide + project templates + ready-to-use prompts + render checklist |
+| Bundle | **USD 100** | Everything in Pro + all future updates + commercial license + priority support |
 
 ## License
 
